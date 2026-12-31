@@ -1,0 +1,16 @@
+{
+  "name": "Everybody Down",
+  "url": "http://localhost:5186",
+  "start": "npm run dev",
+  "script": "taketurn/script.py",
+  "acts": "driver",
+  "rate": 60,
+  "keys": {
+    "move": { "axes": { "x": ["left", "right"] } },
+    "whistle": { "button": "space" },
+    "clear": { "button": "space" },
+    "gather": { "button": "e" },
+    "dig": { "button": "f" },
+    "guard": { "button": "q" }
+  }
+}
